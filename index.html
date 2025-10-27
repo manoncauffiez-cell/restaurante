@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>[Restaurant Name]</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #faf8f6; color: #333; }
+        header { background: #b93c2d; color: #fff; padding: 2rem 1rem; text-align: center; }
+        nav { background: #fff; padding: 1rem 0; box-shadow: 0 2px 4px rgba(0,0,0,0.04);}
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; }
+        nav ul li { margin: 0 1.5rem; }
+        nav ul li a { color: #b93c2d; text-decoration: none; font-weight: bold; }
+        .container { max-width: 900px; margin: 2rem auto; padding: 1rem; background: #fff; border-radius: 8px; }
+        h2 { color: #b93c2d; }
+        .menu { display: flex; flex-wrap: wrap; gap: 2rem; }
+        .menu-item { flex: 1 1 250px; background: #fcf3ef; padding: 1rem; border-radius: 6px; margin-bottom: 1rem;}
+        .contact-info, .hours, .location { margin: 1rem 0; }
+        footer { background: #b93c2d; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem;}
+        @media (max-width:600px) {
+            .menu { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>[Restaurant Name]</h1>
+        <p>[Fresh Flavors, Cozy Atmosphere]</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#hours">Hours</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                Welcome to [Restaurant Name], where we serve [cuisine type, e.g., Italian, French, Asian Fusion] in the heart of [City or Neighborhood]. We are passionate about delivering delicious food and unforgettable dining experiences.
+            </p>
+        </section>
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <h3>Signature Dish 1</h3>
+                    <p>[Description of dish]</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Signature Dish 2</h3>
+                    <p>[Description of dish]</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Vegetarian Option</h3>
+                    <p>[Description of dish]</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Dessert</h3>
+                    <p>[Description of dessert]</p>
+                </div>
+            </div>
+        </section>
+        <section id="hours" class="hours">
+            <h2>Opening Hours</h2>
+            <p>
+                Monday – Friday: [Opening Time] – [Closing Time]<br>
+                Saturday – Sunday: [Opening Time] – [Closing Time]
+            </p>
+        </section>
+        <section id="location" class="location">
+            <h2>Location</h2>
+            <p>
+                [Street Address]<br>
+                [City, State, ZIP Code]<br>
+                <a href="[Google Maps URL]" target="_blank">View on Map</a>
+            </p>
+        </section>
+        <section id="contact" class="contact-info">
+            <h2>Contact & Reservations</h2>
+            <p>
+                Phone: [Contact Number]<br>
+                Email: <a href="mailto:[Contact Email]">[Contact Email]</a><br>
+                [Optional: Online Booking Link]
+            </p>
+            <p>
+                Follow us: 
+                <a href="[Instagram URL]" target="_blank">Instagram</a> |
+                <a href="[Facebook URL]" target="_blank">Facebook</a> |
+                <a href="[Twitter URL]" target="_blank">Twitter</a>
+            </p>
+        </section>
+        <section id="story">
+            <h2>Our Story</h2>
+            <p>
+                [Share a brief story about the restaurant’s history, inspiration, or values.]
+            </p>
+        </section>
+    </div>
+    <footer>
+        &copy; [Year] [Restaurant Name]. All rights reserved.
+    </footer>
+</body>
+</html>
